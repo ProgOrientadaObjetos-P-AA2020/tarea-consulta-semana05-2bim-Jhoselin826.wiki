@@ -25,10 +25,16 @@ Además existen otras posibilidades más avanzadas:
 * Rules: Pueden ejecutar código antes, después o dentro de los métodos (@Rule)
 ## Ejemplo
 ![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_eclipse.gif)
+
 ![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_eclipse1.gif)
-![]http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_asistente.gif)
+
+![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_asistente.gif)
+
 ![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_metodos.gif)
+
 ![](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-Jhoselin826/master/JUint/Junit.PNG)
+
 ![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_resultados.gif)
+
 Bibliografia:
 Recuperado de : https://blog.softtek.com/es/testing-unitario
